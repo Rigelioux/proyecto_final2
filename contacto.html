@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <header class="cabecera">
+        <div class="contenedor cabecera-contenido">
+            <a class="logo" href="index.html">Museo <span>de Consolas</span></a>
+            <nav class="menu-principal">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="exposiciones.html">Exposiciones</a></li>
+                    <li><a href="horario.html">Horario</a></li>
+                    <li><a href="ubicacion.html">Ubicación</a></li>
+                    <li><a href="entradas.html">Entradas</a></li>
+                    <li><a href="contacto.html" class="activo">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor seccion">
+        <h1>Contacto</h1>
+        <p class="seccion-intro">
+            Para dudas sobre visitas, exposiciones, prensa o actividades educativas,
+            puedes comunicarte con nosotros por los siguientes medios.
+        </p>
+
+        <div class="info-rapida">
+            <div class="redes">
+                <section>
+                    <h2>Datos de contacto</h2>
+                    <ul>
+                        <ul><strong>Correo:</strong> <a href="mailto:rigel_hyo@live.com">rigel_hyo@live.com</a></li>
+                            <li><strong>Teléfono:</strong> +52 275 100 3548</li>
+                            <li><strong>Horario de atención telefónica:</strong> martes a domingo, 10:00 – 17:00</li>
+                        </ul>
+                </section>
+
+                <section>
+                    <h2>Redes sociales</h2>
+                    <ul>
+                        <li><strong>Facebook:</strong> Rigel Guerrero</li>
+                        <li><strong>Instagram:</strong> rigel_campanur</li>
+                        <li><strong>X (antes Twitter):</strong> @rigelioux</li>
+                    </ul>
+                </section>
+            </div>
+            
+
+            <section class="info-bloque">
+                <h2>Formulario de contacto</h2>
+                <p>Este formulario es únicamente informativo dentro del proyecto; no envía datos.</p>
+
+                <form class="formulario" action="#" method="post">
+                    <div class="campo">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com">
+                    </div>
+
+                    <div class="campo">
+                        <label for="asunto">Asunto</label>
+                        <select id="asunto" name="asunto">
+                            <option value="">Selecciona una opción</option>
+                            <option value="visita">Información para visitas</option>
+                            <option value="exposiciones">Exposiciones</option>
+                            <option value="prensa">Prensa y difusión</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje"></textarea>
+                    </div>
+
+                    <div class="campo campo-check">
+                        <label>
+                            <input type="checkbox" name="acepto">
+                            Acepto que mis datos se usen únicamente para responder a esta consulta.
+                        </label>
+                    </div>
+
+                    <button class="boton" type="submit">Enviar mensaje</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor pie-contenido">
+            <div>
+                <h3>Museo de Consolas</h3>
+                <p>Del Pong a la nueva generación.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="exposiciones.html">Exposiciones</a></li>
+                    <li><a href="horario.html">Horario</a></li>
+                    <li><a href="ubicacion.html">Ubicación</a></li>
+                    <li><a href="entradas.html">Entradas</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <ul>
+                    <li>Correo: <a href="mailto:rigel_hyo@live.com">rigel_hyo@live.com</a>
+                    </li>
+                    <li>Teléfono: +52 275 100 3548</li>
+                </ul>
+            </div>
+        </div>
+        <div class="contenedor pie-pagina">
+            <p>Proyecto final de Programación Web I</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
